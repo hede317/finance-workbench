@@ -1,0 +1,13 @@
+{
+  "name": "财务部长工作台 Finance Director Workbench",
+  "short_name": "财务工作台",
+  "description": "收支·应收应付·资金·报表一体化财务工作台，28 模块八语界面",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#edf2fa",
+  "theme_color": "#0a2a66",
+  "lang": "zh-CN",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
