@@ -92,9 +92,8 @@ python3 server.py 8013
 ├── server.py       # 静态服务 + /health 探活（端口参数化，默认 8013）
 ├── manifest.json   # PWA 清单
 ├── icon.svg        # 应用图标
-├── screenshots/    # README 演示截图
-│   ├── fw-home.png       # 中文界面
-│   └── fw-ar-rtl.png     # 阿拉伯语 RTL 界面
+├── fw-home.png     # README 演示截图（中文界面）
+├── fw-ar-rtl.png   # README 演示截图（阿拉伯语 RTL 界面）
 ├── ref/            # 设计参考稿（Qoder 阶段素材）
 └── .gitignore
 ```
